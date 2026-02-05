@@ -1,0 +1,6 @@
+@UnleashSolution.NetApi_HostAddress = http://localhost:5252
+
+GET {{UnleashSolution.NetApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

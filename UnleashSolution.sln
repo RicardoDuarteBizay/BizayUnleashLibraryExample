@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnleashSolution.NetApi", "UnleashSolution.NetApi\UnleashSolution.NetApi.csproj", "{76BF8193-81B8-4516-8B3C-7B0EFEC4928E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UnleashSolution.Library", "UnleashSolution.Library\UnleashSolution.Library.csproj", "{2FE16F64-E0EA-4D34-A8D0-88121FA4A0B8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{76BF8193-81B8-4516-8B3C-7B0EFEC4928E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76BF8193-81B8-4516-8B3C-7B0EFEC4928E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76BF8193-81B8-4516-8B3C-7B0EFEC4928E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76BF8193-81B8-4516-8B3C-7B0EFEC4928E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2FE16F64-E0EA-4D34-A8D0-88121FA4A0B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2FE16F64-E0EA-4D34-A8D0-88121FA4A0B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2FE16F64-E0EA-4D34-A8D0-88121FA4A0B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2FE16F64-E0EA-4D34-A8D0-88121FA4A0B8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {56E995B9-73E2-4921-B944-1FB0BC7CA0C9}
+	EndGlobalSection
+EndGlobal
